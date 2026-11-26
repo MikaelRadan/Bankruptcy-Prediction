@@ -1,3 +1,7 @@
 best_model.joblib
 .venv/
+venv/
 desktop.ini
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

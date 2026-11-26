@@ -1,0 +1,8 @@
+{
+  "model_name": "HistGradientBoostingClassifier",
+  "chosen_threshold": 0.015,
+  "cv_pr_auc": 0.505,
+  "cv_roc_auc": 0.9335,
+  "test_roc_auc": 0.9616,
+  "test_pr_auc": 0.5242
+}
