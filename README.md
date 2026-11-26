@@ -6,7 +6,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.9.0-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 
-🔗 **Live Web Application:** [Corporate Bankruptcy Risk Intelligence Platform](https://bankruptcy-prediction-mrhk.streamlit.app/)  
+🔗 **Live Web Application:** [Corporate Bankruptcy Risk Intelligence Platform](https://bankruptcy-prediction-mr.streamlit.app/)  
 📄 **Deep-Dive Documentation:** [Engineering & Technical Report (`TECHNICAL_REPORT.md`)](TECHNICAL_REPORT.md)
 
 This repository is organized into two integrated parts:
